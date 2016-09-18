@@ -1,6 +1,6 @@
 All the references to the Game namespace
 
-[Anchor](#Anchor)
+[Anchor](#anchor)
 
 asd
 
