@@ -34,7 +34,7 @@ Used to remove a Game Object from the game.
 ####Informations  
 Used to retrieve a Texture that was added using the `Texture(url, name)` constructor.
 ####Returns
-The Texture if found.
+The Texture, if found.
 
 #Attributes
 ###deltaTime  
