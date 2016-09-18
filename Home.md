@@ -2,7 +2,7 @@ Welcome to the **InsanEngine** wiki!
 
 Here you can find all the references to the Engine
 
-[Game](Game) - The main "class" of the engine, contains everything you need to use for the basics of the game: Game Objects, Sprites, Textures, ...
+[Game](Game) - The main "class" of the engine, contains everything you need to use for the basics of the game.
 
 [Input](Input) - For the Input by the user.
 
