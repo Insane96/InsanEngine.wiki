@@ -8,7 +8,7 @@ Check out the tutorial:
 Or the references to everything available in the engine  
 * [Game](Game) - The main "class" of the engine, contains everything you need to use for the basics of the game.  
 * [Input](Input) - For the user's Input.  
-* [Vector2](Vector2) - Used (mostly) for the position values of objects using `x` and `y` values, includes some static functions to manage the values  
+* [Vector2](Vector2) - Used (mostly) for the position values of objects with `x` and `y` values, includes some static functions to manage the values  
 * [Sprite](Sprite) - Gameobject used to create sprite with a [Texture](Texture)  
 * [Texture](Texture) - Contains image and name of the texture  
 * [Text](Text) - Used to create and display text in the game  
