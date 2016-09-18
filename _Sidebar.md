@@ -1,4 +1,5 @@
-[Home](Home)
+[Home](Home)  
+It's like your house, is the home
 
 [Game](Game)
 
